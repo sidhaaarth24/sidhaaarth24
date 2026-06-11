@@ -31,7 +31,7 @@
 ## 📬 Contact Me
 <br>
 <p align="center">
-  <a href="https://sidhaaarth24.github.io/SidSphere/" target="_blank">
+  <a href="https://sidhaaarth24.github.io/sidsphere/" target="_blank">
     <img src="https://img.shields.io/badge/Website-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
   &nbsp;
